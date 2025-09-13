@@ -1,0 +1,5 @@
+flask
+flask-httpauth
+werkzeug
+watchdog
+python-vlc
